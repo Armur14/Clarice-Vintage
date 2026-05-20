@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Clarice Vintage - Transforming vintage fabric into unique garments. Handcrafted 60s & 70s style dresses, coats, co-ords, scarves, and bags. Made to order and ready to ship.">
+  <title>Clarice Vintage | Unique Retro Garments & Accessories</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="logo.jpg">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Sticky Taskbar/Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" id="nav-logo-link">
+        <div class="logo-circle">
+          <img src="logo.jpg" alt="Clarice Vintage Logo">
+        </div>
+        <span class="logo-text">Clarice Vintage</span>
+      </a>
+      
+      <!-- Desktop Navigation Menu -->
+      <ul class="nav-menu" id="nav-menu-desktop">
+        <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li class="nav-item"><a href="#info" class="nav-link">Info</a></li>
+        <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      
+      <!-- Mobile Menu Toggle Button -->
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer">
+    <button class="drawer-close" id="drawer-close" aria-label="Close menu">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+    <ul class="drawer-menu">
+      <li><a href="#home" class="drawer-link">Home</a></li>
+      <li><a href="#gallery" class="drawer-link">Gallery</a></li>
+      <li><a href="#info" class="drawer-link">Info</a></li>
+      <li><a href="#contact" class="drawer-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero Section -->
+  <header id="home" class="hero-section">
+    <div class="hero-bg-container">
+      <div class="hero-overlay"></div>
+      <div class="hero-fade-bottom"></div>
+    </div>
+    <div class="hero-content">
+      <!-- Centered Vintage Logo Card / Badge Overlay -->
+      <div class="hero-badge">
+        <h1 class="visually-hidden">Clarice Vintage</h1>
+        <!-- Small stamp styling with retro elements -->
+        <div class="badge-tag">HANDCRAFTED IN LONDON</div>
+        <div class="badge-divider"></div>
+        <p class="badge-desc"><span class="badge-icon">♻️</span> Transforming vintage fabric into unique garms</p>
+        <p class="badge-desc"><span class="badge-icon">🍄</span> Taking custom orders! DM me ❤️</p>
+        <div class="badge-footer">
+          <a href="#gallery" class="hero-cta-btn">View Gallery</a>
+          <a href="#contact" class="hero-cta-btn secondary">Order Custom</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="gallery-section">
+    <div class="section-container">
+      <div class="section-header">
+        <h2 class="section-title">Vintage Gallery</h2>
+        <p class="section-subtitle">Explore our collection of custom and ready-to-ship retro pieces</p>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div class="gallery-filters" id="gallery-filters">
+        <button class="filter-btn active" data-filter="all">All Items</button>
+        <button class="filter-btn" data-filter="dresses">Dresses</button>
+        <button class="filter-btn" data-filter="coats">Coats</button>
+        <button class="filter-btn" data-filter="coords">Co-ords</button>
+        <button class="filter-btn" data-filter="scarves">Scarves</button>
+        <button class="filter-btn" data-filter="totes">Totes</button>
+        <button class="filter-btn" data-filter="skirts">Skirts</button>
+        <button class="filter-btn" data-filter="sunglasses">Sunglasses</button>
+      </div>
+
+      <!-- Gallery Grid -->
+      <div class="gallery-grid" id="gallery-grid">
+        
+        <!-- Dresses -->
+        <div class="gallery-item" data-category="dresses" data-title="Blue Sadie Dress">
+          <div class="gallery-img-wrapper">
+            <img loading="lazy" src="blue sadie dress.png" alt="Blue Sadie Dress">
+            <div class="gallery-item-overlay">
+              <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+              <h3 class="item-title">Blue Sadie Dress</h3>
+              <span class="item-category">Dresses</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="dresses" data-title="Curtain Fabric Sadie Dress">
+          <div class="gallery-img-wrapper">
+            <img loading="lazy" src="curtain fabric sadie.png" alt="Curtain Fabric Sadie Dress">
+            <div class="gallery-item-overlay">
+              <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+              <h3 class="item-title">Curtain Fabric Sadie</h3>
+              <span class="item-category">Dresses</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="dresses" data-title="Custom Sadie & Matching Bag">
+          <div class="gallery-img-wrapper">
+            <img loading="lazy" src="custom sadie and matching bag.png" alt="Custom Sadie & Matching Bag">
+            <div class="gallery-item-overlay">
+              <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+              <h3 class="item-title">Custom Sadie & Matching Bag</h3>
+              <span class="item-category">Dresses</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="dresses" data-title="Flower Power Mini Dress">
+          <div class="gallery-img-wrapper">
+            <img loading="lazy" src="flower power mini dress.png" alt="Flower Power Mini Dress">
+            <div class="gallery-item-overlay">
+              <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+              <h3 class="item-title">Flower Power Mini Dress</h3>
+              <span class="item-category">Dresses</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="dresses" data-title="Sparkly Sadie Dress">
+          <div class="gallery-img-wrapper">
+            <img loading="lazy" src="sparkly sadie dress.png" alt="Sparkly Sadie Dress">
+            <div class="gallery-item-overlay">
+              <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+              <h3 class="item-title">Sparkly Sadie Dress</h3>
+              <span class="item-category">Dresses</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coats -->
+        <div class="gallery-item" data-category="coats" data-title="Red Space Age 60s Style Wool Coat">
+          <div class="gallery-img-wrapper">
+            <img loading="lazy" src="red space age 60s style wool coat.png" alt="Red Space Age 60s Style Wool Coat">
+            <div class="gallery-item-overlay">
+              <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+              <h3 class="item-title">Red Space Age 60s Wool Coat</h3>
+              <span class="item-category">Coats</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Co-ords -->
+        <div class="gallery-item" data-category="coords" data-title="1960s Co-ord">
+          <div class="gallery-img-wrapper">
+            <img loading="lazy" src="1960s coord.png" alt="1960s Co-ord">
+            <div class="gallery-item-overlay">
+              <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+              <h3 class="item-title">1960s Co-ord</h3>
+              <span class="item-category">Co-ords</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skirts -->
+        <div class="gallery-item" data-category="skirts" data-title="Penny Lane Mini Skirt Brown">
+          <div class="gallery-img-wrapper">
+            <img loading="lazy" src="penny lane mini skirt brown.png" alt="Penny Lane Mini Skirt Brown">
+            <div class="gallery-item-overlay">
+              <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+              <h3 class="item-title">Penny Lane Mini Skirt Brown</h3>
+              <span class="item-category">Skirts</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Totes -->
+        <div class="gallery-item" data-category="totes" data-title="Napkin Tote Bag">
+          <div class="gallery-img-wrapper">
+            <img loading="lazy" src="napkin tote bag.png" alt="Napkin Tote Bag">
+            <div class="gallery-item-overlay">
+              <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+              <h3 class="item-title">Napkin Tote Bag</h3>
+              <span class="item-category">Totes</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="totes" data-title="Tea Towel Tote Bag">
+          <div class="gallery-img-wrapper">
+            <img loading="lazy" src="tea towel tote.png" alt="Tea Towel Tote Bag">
+            <div class="gallery-item-overlay">
+              <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+              <h3 class="item-title">Tea Towel Tote</h3>
+              <span class="item-category">Totes</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Scarves -->
+        <div class="gallery-item" data-category="scarves" data-title="1950s Chiffon Square Scarf">
+          <div class="gallery-img-wrapper">
+            <img loading="lazy" src="1950s chiffon square scarf.png" alt="1950s Chiffon Square Scarf">
+            <div class="gallery-item-overlay">
+              <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+              <h3 class="item-title">1950s Chiffon Square Scarf</h3>
+              <span class="item-category">Scarves</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="scarves" data-title="Polkadot Chiffon Scarf">
+          <div class="gallery-img-wrapper">
+            <img loading="lazy" src="polkadot chiffon.png" alt="Polkadot Chiffon Scarf">
+            <div class="gallery-item-overlay">
+              <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+              <h3 class="item-title">Polkadot Chiffon</h3>
+              <span class="item-category">Scarves</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="scarves" data-title="Vintage Chiffon Square Scarf">
+          <div class="gallery-img-wrapper">
+            <img loading="lazy" src="vintage chiffon square scarf.png" alt="Vintage Chiffon Square Scarf">
+            <div class="gallery-item-overlay">
+              <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+              <h3 class="item-title">Vintage Chiffon Square Scarf</h3>
+              <span class="item-category">Scarves</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="scarves" data-title="Paisley Satin Square Scarf">
+          <div class="gallery-img-wrapper">
+            <img loading="lazy" src="paisley satin square scarf.png" alt="Paisley Satin Square Scarf">
+            <div class="gallery-item-overlay">
+              <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+              <h3 class="item-title">Paisley Satin Square Scarf</h3>
+              <span class="item-category">Scarves</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="scarves" data-title="Liberty Long Scarf">
+          <div class="gallery-img-wrapper">
+            <img loading="lazy" src="liberty long scarf.png" alt="Liberty Long Scarf">
+            <div class="gallery-item-overlay">
+              <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+              <h3 class="item-title">Liberty Long Scarf</h3>
+              <span class="item-category">Scarves</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sunglasses -->
+        <div class="gallery-item" data-category="sunglasses" data-title="Iridescent Pink Sunglasses">
+          <div class="gallery-img-wrapper">
+            <img loading="lazy" src="iridescent pink sunglasses.png" alt="Iridescent Pink Sunglasses">
+            <div class="gallery-item-overlay">
+              <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+              <h3 class="item-title">Iridescent Pink Sunglasses</h3>
+              <span class="item-category">Sunglasses</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="sunglasses" data-title="Tortoiseshell Sunglasses">
+          <div class="gallery-img-wrapper">
+            <img loading="lazy" src="tortoiseshell sunglasses.png" alt="Tortoiseshell Sunglasses">
+            <div class="gallery-item-overlay">
+              <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+              <h3 class="item-title">Tortoiseshell Sunglasses</h3>
+              <span class="item-category">Sunglasses</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Information Section (Price Guide, Size Guide, How to Purchase) -->
+  <section id="info" class="info-section">
+    <div class="section-container">
+      <div class="section-header">
+        <h2 class="section-title">Information Guide</h2>
+        <p class="section-subtitle">Prices, sizing, and details on how to order our custom pieces</p>
+      </div>
+
+      <!-- Tab & Accordion Container -->
+      <div class="info-responsive-tabs">
+        <!-- Desktop Tabs Navigation -->
+        <div class="tabs-nav" role="tablist">
+          <button class="tab-btn active" data-tab="price" role="tab" aria-selected="true" aria-controls="panel-price">
+            <i class="fa-solid fa-tags"></i> Price Guide
+          </button>
+          <button class="tab-btn" data-tab="size" role="tab" aria-selected="false" aria-controls="panel-size">
+            <i class="fa-solid fa-ruler-combined"></i> Size Guide
+          </button>
+          <button class="tab-btn" data-tab="purchase" role="tab" aria-selected="false" aria-controls="panel-purchase">
+            <i class="fa-solid fa-shopping-bag"></i> How to Purchase
+          </button>
+        </div>
+
+        <!-- Panels Wrapper (Adapts to tabs or accordions) -->
+        <div class="tabs-panels">
+          
+          <!-- Tab 1: Price Guide -->
+          <div id="panel-price" class="tab-panel active" role="tabpanel">
+            <button class="accordion-header" aria-expanded="true" aria-controls="panel-price-content">
+              <span><i class="fa-solid fa-tags"></i> Price Guide</span>
+              <i class="fa-solid fa-chevron-down chevron-icon"></i>
+            </button>
+            <div class="panel-content" id="panel-price-content">
+              <div class="panel-inner price-guide-container">
+                <div class="guide-text-box">
+                  <p class="guide-intro">
+                    All garment prices are subject to small variances in fabric prices. When sourcing vintage materials they can get costly, therefore each garment will differ in price slightly depending on the cost of materials.
+                  </p>
+                </div>
+                <div class="price-cards">
+                  <!-- Styled as cute retro tickets -->
+                  <div class="ticket-card">
+                    <div class="ticket-stub">
+                      <span>CLARICE</span>
+                    </div>
+                    <div class="ticket-body">
+                      <h3>Lady Madonna Dress</h3>
+                      <p class="price-range">£120 – £170</p>
+                      <span class="ticket-note">Made to Order</span>
+                    </div>
+                  </div>
+                  
+                  <div class="ticket-card">
+                    <div class="ticket-stub">
+                      <span>CLARICE</span>
+                    </div>
+                    <div class="ticket-body">
+                      <h3>Penny Lane Skirt</h3>
+                      <p class="price-range">£60 – £80</p>
+                      <span class="ticket-note">Made to Order</span>
+                    </div>
+                  </div>
+                  
+                  <div class="ticket-card">
+                    <div class="ticket-stub">
+                      <span>CLARICE</span>
+                    </div>
+                    <div class="ticket-body">
+                      <h3>Tea Towel Totes</h3>
+                      <p class="price-range">£25 – £35</p>
+                      <span class="ticket-note">Sourced Vintage Materials</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 2: Size Guide -->
+          <div id="panel-size" class="tab-panel" role="tabpanel">
+            <button class="accordion-header" aria-expanded="false" aria-controls="panel-size-content">
+              <span><i class="fa-solid fa-ruler-combined"></i> Size Guide</span>
+              <i class="fa-solid fa-chevron-down chevron-icon"></i>
+            </button>
+            <div class="panel-content" id="panel-size-content">
+              <div class="panel-inner size-guide-container">
+                <div class="guide-text-box">
+                  <p class="guide-intro">
+                    Please refer to the measurements below when ordering custom items or checking fit for ready-to-ship garments.
+                  </p>
+                </div>
+                <div class="table-responsive">
+                  <table class="size-table">
+                    <thead>
+                      <tr>
+                        <th>Size</th>
+                        <th>Bust</th>
+                        <th>Waist</th>
+                        <th>Hips</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td class="size-name">XS</td>
+                        <td>32 – 34"</td>
+                        <td>26 – 28"</td>
+                        <td>35 – 37"</td>
+                      </tr>
+                      <tr>
+                        <td class="size-name">S</td>
+                        <td>36 – 38"</td>
+                        <td>30 – 32"</td>
+                        <td>39 – 41"</td>
+                      </tr>
+                      <tr>
+                        <td class="size-name">M</td>
+                        <td>40 – 42"</td>
+                        <td>34 – 36"</td>
+                        <td>43 – 45"</td>
+                      </tr>
+                      <tr>
+                        <td class="size-name">L</td>
+                        <td>44 – 46"</td>
+                        <td>38 – 40"</td>
+                        <td>47 – 49"</td>
+                      </tr>
+                      <tr>
+                        <td class="size-name">XL</td>
+                        <td>48 – 50"</td>
+                        <td>42 – 44"</td>
+                        <td>50 – 52"</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 3: How to Purchase -->
+          <div id="panel-purchase" class="tab-panel" role="tabpanel">
+            <button class="accordion-header" aria-expanded="false" aria-controls="panel-purchase-content">
+              <span><i class="fa-solid fa-shopping-bag"></i> How to Purchase</span>
+              <i class="fa-solid fa-chevron-down chevron-icon"></i>
+            </button>
+            <div class="panel-content" id="panel-purchase-content">
+              <div class="panel-inner purchase-container">
+                <div class="purchase-grid">
+                  
+                  <div class="purchase-card">
+                    <div class="purchase-card-icon"><i class="fa-solid fa-scissors"></i></div>
+                    <h3>Our Made to Order Service</h3>
+                    <p>Just send me a message and we can have a chat about the following:</p>
+                    <ul>
+                      <li>Choose your fabrics from our collection (or if you have fabric you've found, you can send it to me).</li>
+                      <li>Provide your measurements and specify any special features or alterations you'd like.</li>
+                      <li>I am very accommodating and flexible!</li>
+                      <li>Lead time is dependent on how busy I am, but the maximum wait for a product is two weeks.</li>
+                    </ul>
+                  </div>
+
+                  <div class="purchase-card">
+                    <div class="purchase-card-icon"><i class="fa-solid fa-truck-fast"></i></div>
+                    <h3>Ready to Ship</h3>
+                    <p>Quick details for immediate items:</p>
+                    <ul>
+                      <li>Anything listed as "for sale" on my grid or available in the "ready to ship" story highlight will be dispatched the same day or the day after purchase.</li>
+                      <li>To purchase, simply comment on the post, send a direct message, or reply directly to the story highlight!</li>
+                    </ul>
+                  </div>
+
+                  <div class="purchase-card full-width-card">
+                    <div class="purchase-card-icon"><i class="fa-solid fa-credit-card"></i></div>
+                    <h3>Payment & Delivery Information</h3>
+                    <div class="payment-details">
+                      <div class="detail-item">
+                        <strong><i class="fa-brands fa-paypal"></i> Payment Methods</strong>
+                        <span>Payment is securely taken via PayPal or BACS.</span>
+                      </div>
+                      <div class="detail-item">
+                        <strong><i class="fa-solid fa-envelope"></i> UK Postage</strong>
+                        <span>£7 (Royal Mail tracked)</span>
+                      </div>
+                      <div class="detail-item">
+                        <strong><i class="fa-solid fa-globe"></i> International Postage</strong>
+                        <span>POA (Price On Application, usually between £15 – £20 per garment)</span>
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Footer Section -->
+  <footer id="contact" class="footer-section">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <img src="logo.jpg" alt="Clarice Vintage Logo">
+        </div>
+        <h2>Clarice Vintage</h2>
+        <p class="footer-tagline">Unique, handmade garments crafted from sourced retro fabrics.</p>
+      </div>
+
+      <div class="footer-cta-container">
+        <h3>Ready to own a piece or place a custom order?</h3>
+        <p>Drop a message on Instagram to discuss fabric options, sizing, or to purchase ready-to-ship items.</p>
+        
+        <!-- Highly visible Call-to-action button -->
+        <a href="https://www.instagram.com/clarice.vintage/" target="_blank" rel="noopener noreferrer" class="instagram-cta-btn">
+          <i class="fa-brands fa-instagram"></i> Message me on Instagram
+        </a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Clarice Vintage London. All rights reserved.</p>
+        <p class="footer-credits">Made with ❤️ for retro style lovers</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close image viewer">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+    
+    <button class="lightbox-nav prev" id="lightbox-prev" aria-label="Previous image">
+      <i class="fa-solid fa-chevron-left"></i>
+    </button>
+    
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="Expanded View">
+      <div class="lightbox-caption">
+        <h3 id="lightbox-title">Image Title</h3>
+        <span id="lightbox-category">Category</span>
+      </div>
+    </div>
+    
+    <button class="lightbox-nav next" id="lightbox-next" aria-label="Next image">
+      <i class="fa-solid fa-chevron-right"></i>
+    </button>
+  </div>
+
+  <!-- Scripts -->
+  <script type="module" src="main.js"></script>
+</body>
+</html>
